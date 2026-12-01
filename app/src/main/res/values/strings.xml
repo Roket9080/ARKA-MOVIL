@@ -5,7 +5,7 @@
     <string-array name="niveles_riesgo">
         <item>Seleccione un nivel...</item>
         <item>Bajo</item>
-        <item>Medio</item>
+        <item>Moderado</item>
         <item>Alto</item>
         <item>Crítico</item>
     </string-array>

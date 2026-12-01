@@ -245,5 +245,16 @@
             android:textSize="16sp"
             android:textStyle="bold" />
 
+        <Button
+            android:id="@+id/btnVerEvaluaciones"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/fondo_boton_evaluacion"
+            android:backgroundTint="@null"
+            android:text="Ver evaluaciones registradas"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false" />
+
     </LinearLayout>
 </ScrollView>
