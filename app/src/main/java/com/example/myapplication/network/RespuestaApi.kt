@@ -1,4 +1,4 @@
-package network
+package com.example.myapplication.network
 
 data class RespuestaApi(
     val mensaje: String,
